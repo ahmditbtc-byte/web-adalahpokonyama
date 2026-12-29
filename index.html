@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buat Marsha </title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="intro" id="intro">
+        <button class="intro-flower" aria-label="Pencet bunganya">🌷</button>
+        <p>hai pencet bunganya bos 👆</p>
+    </div>
+
+    <div class="hearts" id="hearts"></div>
+
+    <nav>
+        <div class="logo">untuk marsha</div>
+        <span>Website itu lohh</span>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="small-title">KEJUTAN KECIL BUAT KAMU</p>
+            <h1>Hai, <span>Marsha!</span></h1>
+            <p class="description">
+                cuma pingin bikin aja, Semoga bisa bikin kamu senyum yaaa
+            </p>
+            <button onclick="showWelcome()">Buka </button>
+        </div>
+
+        <div class="hero-photo">
+            <div class="photo-frame">
+                <img src="images/marsha1.jpg" alt="Foto Marsha">
+                <p></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <p class="small-title">CATATAN KECIL</p>
+        <h2>gituu lah</h2>
+        <p class="about-text">
+            ada orang yang bikin hari biasa terasa lebih spesial. Kamu salah satunya anjay.
+        </p>
+    </section>
+
+    <section class="gallery">
+        <p class="small-title">MOMEN KECIL</p>
+        <h2>foto nya yang pas itu soalnya baguss dan gaada lagi </h2>
+
+        <div class="gallery-grid">
+            <div class="gallery-card">
+                <img src="images/marsha1.jpg" alt="Marsha 1">
+                <p>bintang juga kalah inima</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="images/marsha2.jpg" alt="Marsha 2">
+                <p>langit juga kalah sii</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="images/marsha3.jpg" alt="Marsha 3">
+                <p>RCTI aja kalah oke </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>pencet ajaa</h2>
+        <div class="buds">
+            <button data-bunga="🌷" data-pesan="Hayu ML">🌱</button>
+            <button data-bunga="🌸" data-pesan="bahagia terus ya">🌱</button>
+            <button data-bunga="🌻" data-pesan="hayuuuu">🌱</button>
+        </div>
+        <p id="pesanBunga" aria-live="polite">satu-satu yaa</p>
+    </section>
+
+    <section class="jail">
+        <h2 id="tanya">senyum dulu bos</h2>
+        <div class="pilihan">
+            <button id="mau">udah</button>
+            <button id="nggak">nggakk</button>
+        </div>
+    </section>
+
+    <section class="message">
+        <div class="message-card">
+            <p class="small-title">PENCET AJA YAAA</p>
+            <h2>inilohhh</h2>
+            <p>Ada sesuatu yang pengen kamu baca...</p>
+            <button onclick="openLetter()">Buka Surat 💌</button>
+        </div>
+    </section>
+
+    <div class="popup" id="letterPopup">
+        <div class="popup-content">
+            <button class="close" onclick="closeLetter()">×</button>
+            <div class="flower">🌷</div>
+            <h2>Buat Marsha,</h2>
+            <p>
+                gatau harus ngetik apa tapi 
+                aku harap kamu selalu bahagia
+                pokonya bahagia terus ya
+                km cantik kalo bahagia, anjay tapi seriuss cantik
+                oh iya yang kaya kamu ga pantes disakitinnn
+            
+                
+            </p>
+            <p>udah yaa, soalnya gabisa di jelasin sama ketikan susahh pkonnya ma </p>
+            <h3>— jangan lupa slebeww boss</h3>
+        </div>
+    </div>
+
+    <footer>
+        <p>semoga selalu dikelilingi orang-orang yang baikkkk yaaaaa   </p>
+    </footer>
+
+    <button class="musik" id="musik" aria-label="Nyalakan atau matikan musik">🔇</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

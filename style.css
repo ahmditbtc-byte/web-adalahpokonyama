@@ -1,0 +1,56 @@
+:root{--bg:#ffe4ee;--soft:#fff5f8;--pink:#ff6fa5;--deep:#b8285f;--text:#5c2a40}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--text);text-align:center;overflow-x:hidden;
+ background:var(--bg) radial-gradient(#fff 3px,transparent 4px) 0 0/34px 34px}
+h1,h2,h3{font-family:'Playfair Display',serif;color:var(--deep)}
+h1{font-size:clamp(3rem,12vw,5.5rem);line-height:1.1;margin:8px 0 16px}
+h1 span{display:inline-block;color:var(--pink);font-style:italic}
+h2{font-size:2rem;margin:6px 0 20px}
+p{line-height:1.7}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6%;font-size:.85rem}
+.logo{font-weight:600;font-size:1.1rem;color:var(--deep)}
+section{padding:56px 6%}
+.small-title{font-size:.8rem;font-weight:600;color:var(--deep)}
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:48px}
+.hero-content{max-width:460px}
+.description{margin-bottom:26px}
+button{font:600 1rem 'DM Sans',sans-serif;background:var(--deep);color:#fff;border:0;border-radius:99px;padding:14px 28px;cursor:pointer;box-shadow:0 5px 0 var(--pink);transition:transform .15s}
+button:hover{transform:translateY(-3px)}
+button:active{transform:translateY(4px);box-shadow:0 1px 0 var(--pink)}
+.photo-frame,.gallery-card{background:#fff;padding:12px 12px 14px;border-radius:18px;box-shadow:0 12px 30px #b8285f30}
+.photo-frame{width:min(300px,80vw);transform:rotate(3deg);animation:float 4s ease-in-out infinite}
+img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;background:var(--bg);margin-bottom:10px}
+.about,.message{background:var(--soft)}
+.about-text{max-width:420px;margin:auto;font-size:1.15rem}
+.gallery-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:28px}
+.gallery-card{width:min(260px,82vw);transform:rotate(-3deg);transition:transform .3s}
+.gallery-card:nth-child(2){transform:rotate(2deg)}
+.gallery-card:hover{transform:rotate(0) scale(1.04)}
+.message-card button{margin-top:20px}
+.popup{position:fixed;inset:0;background:#5c2a40aa;display:none;place-items:center;padding:20px;z-index:20}
+.popup.show{display:grid}
+.popup-content{position:relative;background:var(--soft);border:3px dashed var(--pink);border-radius:24px;padding:36px 24px;width:100%;max-width:400px;max-height:90vh;overflow:auto;animation:pop .5s cubic-bezier(.2,1.5,.4,1)}
+.popup-content p{margin-bottom:14px}
+.close{position:absolute;top:10px;right:10px;width:36px;height:36px;padding:0;box-shadow:none}
+.flower{font-size:3rem}
+footer{padding:32px 6%}
+.hearts{position:fixed;inset:0;pointer-events:none;z-index:25;overflow:hidden}
+.hearts i{position:absolute;bottom:-30px;font-style:normal;color:var(--pink);animation:rise linear forwards}
+.intro{position:fixed;inset:0;z-index:30;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;font-weight:600;cursor:pointer;transition:opacity .6s .5s}
+.intro.gone{opacity:0;pointer-events:none}
+.intro p{transition:opacity .2s}
+.intro.gone p,.intro.gone .intro-flower{opacity:0}
+.petal{position:fixed;z-index:31;pointer-events:none;font-style:normal;transform:translate(-50%,-50%)}
+.intro-flower{font-size:6rem;background:none;box-shadow:none;padding:0;transition:opacity .15s;animation:pop 1s cubic-bezier(.2,1.6,.4,1),float 1.6s 1s ease-in-out infinite}
+@keyframes bye{to{opacity:0;visibility:hidden}}
+@keyframes pop{from{transform:scale(0)}}
+@keyframes float{50%{translate:0 -12px}}
+@keyframes rise{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important}.hearts{display:none}}
+.buds{display:flex;justify-content:center;gap:16px;margin-bottom:18px}
+.buds button{font-size:2.6rem;width:88px;height:88px;padding:0;background:#fff}
+.buds .mekar{animation:pop .5s cubic-bezier(.2,1.6,.4,1)}
+.pilihan{display:flex;justify-content:center;gap:16px;min-height:150px;align-items:flex-start}
+#nggak{position:relative;transition:translate .2s}
+.musik{position:fixed;right:14px;bottom:14px;z-index:15;width:48px;height:48px;padding:0}
